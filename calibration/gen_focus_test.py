@@ -10,7 +10,7 @@ wherever the head is parked.
 
 Z_LIFT = 6.0        # mm, initial lift
 Z_STEP = 0.2        # mm, descent after each line
-X_STEP = 1.5        # mm, spacing between lines
+X_STEP = 1.0        # mm, spacing between lines
 LEN_SHORT = 10.0    # mm
 LEN_LONG = 15.0     # mm, every 5th line
 LONG_EVERY = 5
